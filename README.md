@@ -1,0 +1,2 @@
+Português> Este foi o 2º projeto realizado durante o curso da carreira de "lógica de programação" da Alura, onde eu efetivamente só programei na linguagem JavaScript acompanhado dos orientadores. Os arquivos em HTML e CSS foram fornecidos de antemão para visualização do código escrito em JS.
+English> This was the first project I completed during the "Programming Logic" course at Alura, where I only programmed in JavaScript under the supervision of my instructors. The HTML and CSS files were provided beforehand for viewing the JS code.
